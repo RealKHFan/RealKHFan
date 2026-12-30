@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="RealKHFan: I build private Android apps for GrapheneOS. Every one of them works in airplane mode.">
 
 <p>
-  <img src="assets/badges/offline.svg" height="56" alt="No internet: works in airplane mode">
+  <img src="assets/badges/offline.svg" height="56" alt="Works offline, even in airplane mode">
   <img src="assets/badges/no-google.svg" height="56" alt="No Google: no Play Services or Firebase">
   <img src="assets/badges/no-trackers.svg" height="56" alt="No trackers: no analytics or ads">
   <img src="assets/badges/open-source.svg" height="56" alt="Open source: GPL-3.0 licensed">
@@ -9,24 +9,26 @@
 
 ## About
 
-I build open-source replacements for the Google apps on my own phone: camera, files, notes, keyboard, gallery and screen-time tools. They keep the Material You look people already know, run without Google Play Services, and none of them asks for internet access, so your photos, files, notes and what you type never leave the device.
+I build open-source replacements for the apps on my own phone: music player, files, camera, notes, gallery and nutrition coach. They keep the look people already know and run without Google Play Services, accounts, ads or trackers.
 
-They're made first for GrapheneOS on Pixel, and most of them run on any Android phone.
+Filo, Foco, Notebound and Lumen never ask for internet access. Onda and Vigore work offline too, and only go online for the things that need it, like your own music server or looking up a barcode.
+
+They're made first for GrapheneOS on Pixel, and most of them run on any Android phone. Onda also has a Linux app.
 
 ## Apps
 
-<a href="https://github.com/RealKHFan/foco">
+<a href="https://github.com/RealKHFan/Onda">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/apps/foco-dark.svg">
-    <img src="assets/apps/foco-light.svg" height="68" alt="Foco: Camera for Pixel phones">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/apps/onda-dark.svg">
+    <img src="assets/apps/onda-light.svg" height="68" alt="Onda: Music player for Android and Linux">
   </picture>
 </a>
 
-Laid out like Pixel Camera, without Google. Multi-frame HDR processing saved as Ultra HDR, Night mode, Long Exposure, Action Pan, Panorama, full pro controls and up to 4K 10-bit HDR video, built on CameraX.
+In the style of Spotify, for the music you already own. Plays files on the phone, from a Navidrome server or from Proton Drive, builds daily and weekly mixes, shows lyrics and listening stats, and keeps playlists in sync between the phone and the Linux app. No account and no ads.
 
-<a href="https://github.com/RealKHFan/foco/releases/latest"><img src="assets/badges/download-apk.svg" height="38" alt="Download the Foco APK"></a>
+<a href="https://github.com/RealKHFan/Onda/releases/latest"><img src="assets/badges/download-apk.svg" height="38" alt="Download the Onda APK"></a>
 
-<img src="assets/screens/foco.png" width="100%" alt="Foco screenshots: photo mode, pro controls, long exposure and panorama">
+<img src="assets/screens/onda.png" width="100%" alt="Onda screenshots: home, playlist, library and listening stats">
 
 &nbsp;
 
@@ -45,6 +47,21 @@ In the style of Files by Google. Find large files and duplicates, restore from a
 
 &nbsp;
 
+<a href="https://github.com/RealKHFan/foco">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/apps/foco-dark.svg">
+    <img src="assets/apps/foco-light.svg" height="68" alt="Foco: Camera for Pixel phones">
+  </picture>
+</a>
+
+Laid out like Pixel Camera, without Google. Multi-frame HDR processing saved as Ultra HDR, Night mode, Long Exposure, Action Pan, Panorama, full pro controls and up to 4K 10-bit HDR video, built on CameraX.
+
+<a href="https://github.com/RealKHFan/foco/releases/latest"><img src="assets/badges/download-apk.svg" height="38" alt="Download the Foco APK"></a>
+
+<img src="assets/screens/foco.png" width="100%" alt="Foco screenshots: photo mode, pro controls, long exposure and panorama">
+
+&nbsp;
+
 <a href="https://github.com/RealKHFan/notebound">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/apps/notebound-dark.svg">
@@ -57,21 +74,6 @@ A Google Keep–style home screen and a rich editor: checklists, tables, LaTeX, 
 <a href="https://github.com/RealKHFan/notebound/releases/latest"><img src="assets/badges/download-apk.svg" height="38" alt="Download the Notebound APK"></a>
 
 <img src="assets/screens/notebound.png" width="100%" alt="Notebound screenshots: home screen, editor, checklist and dark theme">
-
-&nbsp;
-
-<a href="https://github.com/RealKHFan/tasto">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/apps/tasto-dark.svg">
-    <img src="assets/apps/tasto-light.svg" height="68" alt="Tasto: Keyboard">
-  </picture>
-</a>
-
-A SwiftKey-style keyboard for German, English, Russian and Japanese. German and English suggestions share one QWERTZ layout, and Japanese works through romaji or 12-key flick input with kana-to-kanji conversion. Tasto learns your words on the phone, lets you review and delete them, and goes incognito by itself in private browser tabs.
-
-<a href="https://github.com/RealKHFan/tasto/releases/latest"><img src="assets/badges/download-apk.svg" height="38" alt="Download the Tasto APK"></a>
-
-<img src="assets/screens/tasto.png" width="100%" alt="Tasto screenshots: German and English typing, Japanese flick input, Russian layout and privacy settings">
 
 &nbsp;
 
@@ -90,18 +92,16 @@ The Google Photos layout: a day-by-day timeline with pinch-to-zoom, folders, inl
 
 &nbsp;
 
-<a href="https://github.com/RealKHFan/hourlock">
+<a href="https://github.com/RealKHFan/Vigore">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/apps/hourlock-dark.svg">
-    <img src="assets/apps/hourlock-light.svg" height="68" alt="Hourlock: App blocker">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/apps/vigore-dark.svg">
+    <img src="assets/apps/vigore-light.svg" height="68" alt="Vigore: Nutrition coach and strength log">
   </picture>
 </a>
 
-About 60 KB in size. Track usage, get warnings, set daily limits or block apps outright. Loosening a rule starts a 3-minute countdown, so limits can't be undone on impulse.
+In the style of MacroFactor, without the subscription. Works out what you really burn from your food log and weight trend, then suggests new targets once a week. Searches about 15,000 foods offline, scans barcodes, has over 350 meal ideas, and logs strength training with plans and progression.
 
-<a href="https://github.com/RealKHFan/hourlock/releases/latest"><img src="assets/badges/download-apk.svg" height="38" alt="Download the Hourlock APK"></a>
-
-<img src="assets/screens/hourlock.png" width="100%" alt="Hourlock screenshots: app list, warning popups, blocked notice and the red unlock screen">
+<img src="assets/screens/vigore.png" width="100%" alt="Vigore screenshots: food timeline, weekly check-in, a meal idea and a workout">
 
 ## Tools
 
